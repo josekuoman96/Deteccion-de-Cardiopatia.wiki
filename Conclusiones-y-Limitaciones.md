@@ -22,7 +22,7 @@ Los promedios por clase se calcularon sobre **todo el DataFrame**, antes de sepa
 Rellenar `chol` con el promedio de la clase `num` introduce información del resultado en una variable predictora. Como ~20 % de `chol` se imputó así, su alta importancia (0.238) **podría estar inflada**. Es una hipótesis razonable que no se verificó en el proyecto.
 
 ### 3. Mezcla de clínicas
-Los 123 ceros de colesterol provienen de la práctica de registro de una clínica. Los tres centros pueden diferir en criterios y población, y el modelo no distingue el origen.
+Los 123 ceros de colesterol coinciden en número con las 123 filas de Switzerland, lo que sugiere (sin comprobarse) que provienen de la práctica de registro de esa clínica. Los tres centros pueden diferir en criterios y población, y el modelo no distingue el origen.
 
 ### 4. Una sola partición
 Las métricas dependen de un único `train_test_split` con `random_state=42`. Con 238 pacientes de test, diferencias de 0.004 en F1 equivalen a un solo paciente y no son estadísticamente concluyentes. Una validación cruzada repetida daría una comparación más sólida.
